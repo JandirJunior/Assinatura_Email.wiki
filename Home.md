@@ -1,0 +1,31 @@
+<html lang="pt-BR">
+	<body>
+		<table style="background-color: #ECF4FF; border-radius: 50px 10px 50px 10px; box-shadow: 10px 10px 10px 10px rgba(30, 150, 190, 0.35); border: 1px solid #006DB0;">
+			<tr>
+				<td>
+					<div>
+					<a href="https://www.linkedin.com/in/jandir-gabrieli-junior"><img src="https://imgur.com/ia0bTMJ.png" alt="img-i" style="width: 100px; border-radius: 1000rem;"></a>
+					</div>
+				</td>
+				<td>
+					<div style="color: #006DB0; background-color: #ECF4FF; border-radius: 30px 10px 0px 0px; ; margin: 1px 20px; padding: 5px 10px 0px; font-family: Tahoma, sans-serif; font-size: 8px;">
+						<b>Atenciosamente!</br>
+					</div>
+					<div style="color: #006DB0; background-color: #ECF4FF; border-radius: 30px 10px 0px 0px; ; margin: 1px 20px; padding: 2px 10px 2px; font-family: Tahoma, sans-serif; font-size: 22px;">
+						<b><span></br></span>
+						<a><span>Jandir Gabrieli Junior.</span><a href="https://www.linkedin.com/in/jandir-gabrieli-junior/"><img src="https://i.imgur.com/uaf4m0h.png" alt="LinkedIn" style="width: 25px; padding: 0px 5px 0px 100px;"></a><a href="https://github.com/JandirJunior"><img src="https://i.imgur.com/lB2oBlh.png" alt="GitHub" style="width: 25px; padding: 0px 0px 0px 5px;"></a>
+						<b><span></br></span>
+					</div>
+					<div style="color: white; background-color: #ECF4FF; padding: 0px 100px 0px; font-family: Tahoma, sans-serif;">
+						<b><span></br></span>
+					</div>
+					<div style="border-radius: 50rem; margin: 1px 25px; background-color: #0077BE; color: white; padding: 5px 15px 5px;  font-family: Tahoma, sans-serif; font-size: 15px;">
+						<b><span>Analista de Regra de Negócios Sênior.</br></span>
+					<div style="border-radius: 50rem; margin: 1px 0px; background-color: #0077BE; color: white; padding: 0px 0px 5px;  font-family: Tahoma, sans-serif; font-size: 10px;">
+						<b><span>Com foco nas Áreas Contábil, Escrita Fiscal e Financeira.</br></span>
+					</div>
+				</td>
+			</tr>
+		</table>
+	</body>
+</html>
